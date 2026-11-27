@@ -1,0 +1,65 @@
+
+# Frontend - temporarily excluded
+/frontend/
+
+# Alembic - migrations and configuration
+alembic/
+**/alembic/
+
+# Dataset and generated artifacts
+data/
+**/data/
+artifacts/
+**/artifacts/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python package initialization files
+__init__.py
+
+# Environment variables and secrets
+.env
+.env.*
+secrets/
+**/secrets/
+credentials/
+**/credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+# Alembic configuration
+**/alembic.ini
+
+# Sensitive backend configuration and seed files
+backend/app/core/config.py
+backend/app/db/database.py
+backend/app/db/seed.py
+# Exclude flagged internal test file
+backend/tests/test_phase5d_internal.py
+# Backend dependencies
+backend/requirements.txt

@@ -1,0 +1,96 @@
+{
+  "logreg_contract_b_plus": {
+    "model_name": "LogReg_Contract_B_Plus",
+    "validation_samples": 108423,
+    "validation_fraud_count": 1200,
+    "pr_auc": 0.7815281825571012,
+    "roc_auc": 0.9949032273859153,
+    "latency_per_1k_ms": 0.04865480791235705,
+    "metrics_at_default_threshold_0_5": {
+      "threshold": 0.5,
+      "precision": 0.2081172894689791,
+      "recall": 0.97,
+      "f1_score": 0.3427057264831444,
+      "false_positive_rate": 0.04130643611911623,
+      "true_positives": 1164,
+      "false_positives": 4429,
+      "true_negatives": 102794,
+      "false_negatives": 36,
+      "alert_volume": 5593,
+      "alert_rate": 0.051584995803473435
+    },
+    "metrics_at_optimal_f1_threshold": {
+      "threshold": 0.95,
+      "precision": 0.6802067946824224,
+      "recall": 0.7675,
+      "f1_score": 0.721221613155834,
+      "false_positive_rate": 0.004038312675452095,
+      "alert_volume": 1354,
+      "alert_rate": 0.012488125213285003
+    },
+    "fit_time_seconds": 4.695978400297463
+  },
+  "rf_contract_b_plus": {
+    "model_name": "RF_Contract_B_Plus",
+    "validation_samples": 108423,
+    "validation_fraud_count": 1200,
+    "pr_auc": 0.8388214607819854,
+    "roc_auc": 0.9952338739511734,
+    "latency_per_1k_ms": 3.107229091992089,
+    "metrics_at_default_threshold_0_5": {
+      "threshold": 0.5,
+      "precision": 0.48236371965185526,
+      "recall": 0.8775,
+      "f1_score": 0.6225243866390777,
+      "false_positive_rate": 0.01053878365649161,
+      "true_positives": 1053,
+      "false_positives": 1130,
+      "true_negatives": 106093,
+      "false_negatives": 147,
+      "alert_volume": 2183,
+      "alert_rate": 0.020134104387445468
+    },
+    "metrics_at_optimal_f1_threshold": {
+      "threshold": 0.7999999999999999,
+      "precision": 0.8679245283018868,
+      "recall": 0.69,
+      "f1_score": 0.7688022284122563,
+      "false_positive_rate": 0.0011751210094849054,
+      "alert_volume": 954,
+      "alert_rate": 0.008798871088237736
+    },
+    "fit_time_seconds": 27.249959900043905
+  },
+  "xgb_contract_b_plus": {
+    "model_name": "XGB_Contract_B_Plus",
+    "validation_samples": 108423,
+    "validation_fraud_count": 1200,
+    "pr_auc": 0.8584338528216288,
+    "roc_auc": 0.9959139441475554,
+    "latency_per_1k_ms": 2.163595365439559,
+    "metrics_at_default_threshold_0_5": {
+      "threshold": 0.5,
+      "precision": 0.4942156409069875,
+      "recall": 0.89,
+      "f1_score": 0.635525141326986,
+      "false_positive_rate": 0.010193708439420647,
+      "true_positives": 1068,
+      "false_positives": 1093,
+      "true_negatives": 106130,
+      "false_negatives": 132,
+      "alert_volume": 2161,
+      "alert_rate": 0.01993119541056787
+    },
+    "metrics_at_optimal_f1_threshold": {
+      "threshold": 0.9,
+      "precision": 0.8269049858889934,
+      "recall": 0.7325,
+      "f1_score": 0.7768448961555457,
+      "false_positive_rate": 0.001716049728136687,
+      "alert_volume": 1063,
+      "alert_rate": 0.009804192837313116
+    },
+    "fit_time_seconds": 11.998998700175434,
+    "best_iteration": 186
+  }
+}

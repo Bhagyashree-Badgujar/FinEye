@@ -1,0 +1,1591 @@
+{
+  "timestamp": "2026-11-09 11:17:08",
+  "coefficients_contract_a": {
+    "intercept": -5.5098748207092285,
+    "features": [
+      {
+        "feature": "cat__category_es_transportation",
+        "coefficient": -7.4918694496154785,
+        "abs_coefficient": 7.4918694496154785,
+        "odds_ratio": 0.0005575995310209692
+      },
+      {
+        "feature": "cat__merchant_M480139044",
+        "coefficient": 5.467710971832275,
+        "abs_coefficient": 5.467710971832275,
+        "odds_ratio": 236.91726684570312
+      },
+      {
+        "feature": "cat__merchant_M1946091778",
+        "coefficient": -5.211279392242432,
+        "abs_coefficient": 5.211279392242432,
+        "odds_ratio": 0.005454690661281347
+      },
+      {
+        "feature": "cat__merchant_M1053599405",
+        "coefficient": -4.751648902893066,
+        "abs_coefficient": 4.751648902893066,
+        "odds_ratio": 0.008637440390884876
+      },
+      {
+        "feature": "cat__merchant_M45060432",
+        "coefficient": -4.3988261222839355,
+        "abs_coefficient": 4.3988261222839355,
+        "odds_ratio": 0.012291761115193367
+      },
+      {
+        "feature": "cat__merchant_M547558035",
+        "coefficient": 4.340055465698242,
+        "abs_coefficient": 4.340055465698242,
+        "odds_ratio": 76.7117919921875
+      },
+      {
+        "feature": "cat__merchant_M1913465890",
+        "coefficient": -4.175269603729248,
+        "abs_coefficient": 4.175269603729248,
+        "odds_ratio": 0.015371046960353851
+      },
+      {
+        "feature": "cat__merchant_M1352454843",
+        "coefficient": -4.002392292022705,
+        "abs_coefficient": 4.002392292022705,
+        "odds_ratio": 0.018271874636411667
+      },
+      {
+        "feature": "cat__merchant_M2122776122",
+        "coefficient": 3.8982203006744385,
+        "abs_coefficient": 3.8982203006744385,
+        "odds_ratio": 49.314605712890625
+      },
+      {
+        "feature": "cat__merchant_M1823072687",
+        "coefficient": -3.8535852432250977,
+        "abs_coefficient": 3.8535852432250977,
+        "odds_ratio": 0.021203581243753433
+      },
+      {
+        "feature": "cat__merchant_M1400236507",
+        "coefficient": -3.8471126556396484,
+        "abs_coefficient": 3.8471126556396484,
+        "odds_ratio": 0.021341267973184586
+      },
+      {
+        "feature": "cat__category_es_leisure",
+        "coefficient": 3.821859359741211,
+        "abs_coefficient": 3.821859359741211,
+        "odds_ratio": 45.68907928466797
+      },
+      {
+        "feature": "cat__merchant_M1873032707",
+        "coefficient": 3.775209903717041,
+        "abs_coefficient": 3.775209903717041,
+        "odds_ratio": 43.606658935546875
+      },
+      {
+        "feature": "cat__merchant_M348934600",
+        "coefficient": -3.63828182220459,
+        "abs_coefficient": 3.63828182220459,
+        "odds_ratio": 0.026297489181160927
+      },
+      {
+        "feature": "cat__merchant_M349281107",
+        "coefficient": -3.242786169052124,
+        "abs_coefficient": 3.242786169052124,
+        "odds_ratio": 0.039054930210113525
+      },
+      {
+        "feature": "cat__merchant_M1842530320",
+        "coefficient": -3.23118257522583,
+        "abs_coefficient": 3.23118257522583,
+        "odds_ratio": 0.03951074555516243
+      },
+      {
+        "feature": "cat__merchant_M1872033263",
+        "coefficient": -3.1966166496276855,
+        "abs_coefficient": 3.1966166496276855,
+        "odds_ratio": 0.040900349617004395
+      },
+      {
+        "feature": "cat__merchant_M840466850",
+        "coefficient": 3.153933048248291,
+        "abs_coefficient": 3.153933048248291,
+        "odds_ratio": 23.42802619934082
+      },
+      {
+        "feature": "cat__category_es_food",
+        "coefficient": -3.1289806365966797,
+        "abs_coefficient": 3.1289806365966797,
+        "odds_ratio": 0.04376238211989403
+      },
+      {
+        "feature": "cat__merchant_M85975013",
+        "coefficient": -3.1289806365966797,
+        "abs_coefficient": 3.1289806365966797,
+        "odds_ratio": 0.04376238211989403
+      },
+      {
+        "feature": "num__merchant_tx_count_30step",
+        "coefficient": -3.122671365737915,
+        "abs_coefficient": 3.122671365737915,
+        "odds_ratio": 0.044039368629455566
+      },
+      {
+        "feature": "cat__merchant_M980657600",
+        "coefficient": 3.1208817958831787,
+        "abs_coefficient": 3.1208817958831787,
+        "odds_ratio": 22.66635513305664
+      },
+      {
+        "feature": "cat__merchant_M1600850729",
+        "coefficient": -3.078000068664551,
+        "abs_coefficient": 3.078000068664551,
+        "odds_ratio": 0.0460512638092041
+      },
+      {
+        "feature": "cat__merchant_M857378720",
+        "coefficient": 2.994913339614868,
+        "abs_coefficient": 2.994913339614868,
+        "odds_ratio": 19.983627319335938
+      },
+      {
+        "feature": "cat__merchant_M2011752106",
+        "coefficient": 2.933638334274292,
+        "abs_coefficient": 2.933638334274292,
+        "odds_ratio": 18.7958927154541
+      },
+      {
+        "feature": "cat__merchant_M1788569036",
+        "coefficient": -2.8982532024383545,
+        "abs_coefficient": 2.8982532024383545,
+        "odds_ratio": 0.05511941760778427
+      },
+      {
+        "feature": "cat__merchant_M923029380",
+        "coefficient": 2.8578548431396484,
+        "abs_coefficient": 2.8578548431396484,
+        "odds_ratio": 17.424110412597656
+      },
+      {
+        "feature": "cat__merchant_M1198415165",
+        "coefficient": 2.7855803966522217,
+        "abs_coefficient": 2.7855803966522217,
+        "odds_ratio": 16.2092227935791
+      },
+      {
+        "feature": "cat__merchant_M97925176",
+        "coefficient": -2.5476014614105225,
+        "abs_coefficient": 2.5476014614105225,
+        "odds_ratio": 0.07826917618513107
+      },
+      {
+        "feature": "cat__merchant_M17379832",
+        "coefficient": 2.4594883918762207,
+        "abs_coefficient": 2.4594883918762207,
+        "odds_ratio": 11.698823928833008
+      },
+      {
+        "feature": "cat__category_es_sportsandtoys",
+        "coefficient": 2.4573419094085693,
+        "abs_coefficient": 2.4573419094085693,
+        "odds_ratio": 11.673739433288574
+      },
+      {
+        "feature": "cat__merchant_M1748431652",
+        "coefficient": 2.3896477222442627,
+        "abs_coefficient": 2.3896477222442627,
+        "odds_ratio": 10.909649848937988
+      },
+      {
+        "feature": "cat__category_es_contents",
+        "coefficient": -2.2851386070251465,
+        "abs_coefficient": 2.2851386070251465,
+        "odds_ratio": 0.10175996273756027
+      },
+      {
+        "feature": "cat__age_cleaned_0",
+        "coefficient": -2.087242841720581,
+        "abs_coefficient": 2.087242841720581,
+        "odds_ratio": 0.12402863800525665
+      },
+      {
+        "feature": "cat__merchant_M50039827",
+        "coefficient": 2.077194929122925,
+        "abs_coefficient": 2.077194929122925,
+        "odds_ratio": 7.982047080993652
+      },
+      {
+        "feature": "cat__merchant_M3697346",
+        "coefficient": 2.0508460998535156,
+        "abs_coefficient": 2.0508460998535156,
+        "odds_ratio": 7.774476528167725
+      },
+      {
+        "feature": "cat__category_es_fashion",
+        "coefficient": -1.980728030204773,
+        "abs_coefficient": 1.980728030204773,
+        "odds_ratio": 0.1379687637090683
+      },
+      {
+        "feature": "cat__gender_cleaned_M",
+        "coefficient": -1.831539273262024,
+        "abs_coefficient": 1.831539273262024,
+        "odds_ratio": 0.16016684472560883
+      },
+      {
+        "feature": "cat__merchant_M1294758098",
+        "coefficient": 1.7710139751434326,
+        "abs_coefficient": 1.7710139751434326,
+        "odds_ratio": 5.876809120178223
+      },
+      {
+        "feature": "cat__merchant_M1353266412",
+        "coefficient": 1.6882697343826294,
+        "abs_coefficient": 1.6882697343826294,
+        "odds_ratio": 5.410111904144287
+      },
+      {
+        "feature": "cat__merchant_M1535107174",
+        "coefficient": 1.6693949699401855,
+        "abs_coefficient": 1.6693949699401855,
+        "odds_ratio": 5.30895471572876
+      },
+      {
+        "feature": "cat__category_es_health",
+        "coefficient": -1.604819655418396,
+        "abs_coefficient": 1.604819655418396,
+        "odds_ratio": 0.2009257972240448
+      },
+      {
+        "feature": "cat__merchant_M348875670",
+        "coefficient": -1.559260368347168,
+        "abs_coefficient": 1.559260368347168,
+        "odds_ratio": 0.2102915495634079
+      },
+      {
+        "feature": "cat__gender_cleaned_F",
+        "coefficient": -1.5324736833572388,
+        "abs_coefficient": 1.5324736833572388,
+        "odds_ratio": 0.21600069105625153
+      },
+      {
+        "feature": "cat__category_es_travel",
+        "coefficient": 1.5294229984283447,
+        "abs_coefficient": 1.5294229984283447,
+        "odds_ratio": 4.615512847900391
+      },
+      {
+        "feature": "cat__category_es_otherservices",
+        "coefficient": 1.5058962106704712,
+        "abs_coefficient": 1.5058962106704712,
+        "odds_ratio": 4.508192539215088
+      },
+      {
+        "feature": "cat__merchant_M1888755466",
+        "coefficient": 1.5058962106704712,
+        "abs_coefficient": 1.5058962106704712,
+        "odds_ratio": 4.508192539215088
+      },
+      {
+        "feature": "cat__category_es_hotelservices",
+        "coefficient": 1.4315533638000488,
+        "abs_coefficient": 1.4315533638000488,
+        "odds_ratio": 4.185195446014404
+      },
+      {
+        "feature": "cat__merchant_M1313686961",
+        "coefficient": -1.3046205043792725,
+        "abs_coefficient": 1.3046205043792725,
+        "odds_ratio": 0.27127546072006226
+      },
+      {
+        "feature": "cat__age_cleaned_UNKNOWN",
+        "coefficient": -1.2984652519226074,
+        "abs_coefficient": 1.2984652519226074,
+        "odds_ratio": 0.2729503810405731
+      },
+      {
+        "feature": "cat__gender_cleaned_E",
+        "coefficient": -1.2984652519226074,
+        "abs_coefficient": 1.2984652519226074,
+        "odds_ratio": 0.2729503810405731
+      },
+      {
+        "feature": "cat__category_es_tech",
+        "coefficient": -1.2466264963150024,
+        "abs_coefficient": 1.2466264963150024,
+        "odds_ratio": 0.2874729633331299
+      },
+      {
+        "feature": "cat__merchant_M1741626453",
+        "coefficient": 1.2266830205917358,
+        "abs_coefficient": 1.2266830205917358,
+        "odds_ratio": 3.409900188446045
+      },
+      {
+        "feature": "cat__merchant_M1416436880",
+        "coefficient": -1.1693761348724365,
+        "abs_coefficient": 1.1693761348724365,
+        "odds_ratio": 0.3105606436729431
+      },
+      {
+        "feature": "num__customer_prior_merchant_degree",
+        "coefficient": 1.13346529006958,
+        "abs_coefficient": 1.13346529006958,
+        "odds_ratio": 3.106402635574341
+      },
+      {
+        "feature": "cat__merchant_M732195782",
+        "coefficient": 1.1217330694198608,
+        "abs_coefficient": 1.1217330694198608,
+        "odds_ratio": 3.0701704025268555
+      },
+      {
+        "feature": "cat__category_es_hyper",
+        "coefficient": 1.0931545495986938,
+        "abs_coefficient": 1.0931545495986938,
+        "odds_ratio": 2.983670949935913
+      },
+      {
+        "feature": "cat__merchant_M855959430",
+        "coefficient": 1.0931545495986938,
+        "abs_coefficient": 1.0931545495986938,
+        "odds_ratio": 2.983670949935913
+      },
+      {
+        "feature": "cat__merchant_M677738360",
+        "coefficient": -0.9805177450180054,
+        "abs_coefficient": 0.9805177450180054,
+        "odds_ratio": 0.37511682510375977
+      },
+      {
+        "feature": "cat__merchant_M1649169323",
+        "coefficient": -0.9618110656738281,
+        "abs_coefficient": 0.9618110656738281,
+        "odds_ratio": 0.38220009207725525
+      },
+      {
+        "feature": "cat__merchant_M495352832",
+        "coefficient": 0.8732556700706482,
+        "abs_coefficient": 0.8732556700706482,
+        "odds_ratio": 2.3946945667266846
+      },
+      {
+        "feature": "cat__category_es_barsandrestaurants",
+        "coefficient": 0.8594909906387329,
+        "abs_coefficient": 0.8594909906387329,
+        "odds_ratio": 2.3619582653045654
+      },
+      {
+        "feature": "cat__merchant_M151143676",
+        "coefficient": 0.8594909906387329,
+        "abs_coefficient": 0.8594909906387329,
+        "odds_ratio": 2.3619582653045654
+      },
+      {
+        "feature": "cat__merchant_M78078399",
+        "coefficient": 0.7496182322502136,
+        "abs_coefficient": 0.7496182322502136,
+        "odds_ratio": 2.116191864013672
+      },
+      {
+        "feature": "cat__merchant_M209847108",
+        "coefficient": 0.6410903334617615,
+        "abs_coefficient": 0.6410903334617615,
+        "odds_ratio": 1.8985499143600464
+      },
+      {
+        "feature": "cat__category_es_home",
+        "coefficient": -0.5425965785980225,
+        "abs_coefficient": 0.5425965785980225,
+        "odds_ratio": 0.5812370777130127
+      },
+      {
+        "feature": "bin__is_new_merchant",
+        "coefficient": 0.5329517722129822,
+        "abs_coefficient": 0.5329517722129822,
+        "odds_ratio": 1.7039546966552734
+      },
+      {
+        "feature": "cat__merchant_M933210764",
+        "coefficient": -0.48964717984199524,
+        "abs_coefficient": 0.48964717984199524,
+        "odds_ratio": 0.6128425598144531
+      },
+      {
+        "feature": "cat__category_es_wellnessandbeauty",
+        "coefficient": 0.47644683718681335,
+        "abs_coefficient": 0.47644683718681335,
+        "odds_ratio": 1.6103425025939941
+      },
+      {
+        "feature": "cat__age_cleaned_5",
+        "coefficient": -0.4545879662036896,
+        "abs_coefficient": 0.4545879662036896,
+        "odds_ratio": 0.6347094178199768
+      },
+      {
+        "feature": "num__amount",
+        "coefficient": 0.44222012162208557,
+        "abs_coefficient": 0.44222012162208557,
+        "odds_ratio": 1.5561583042144775
+      },
+      {
+        "feature": "cat__gender_cleaned_UNKNOWN",
+        "coefficient": -0.44191765785217285,
+        "abs_coefficient": 0.44191765785217285,
+        "odds_ratio": 0.6428025364875793
+      },
+      {
+        "feature": "bin__is_amount_deviation_ratio_missing",
+        "coefficient": 0.41438180208206177,
+        "abs_coefficient": 0.41438180208206177,
+        "odds_ratio": 1.5134347677230835
+      },
+      {
+        "feature": "cat__merchant_M2080407379",
+        "coefficient": -0.37912270426750183,
+        "abs_coefficient": 0.37912270426750183,
+        "odds_ratio": 0.6844615936279297
+      },
+      {
+        "feature": "cat__age_cleaned_4",
+        "coefficient": -0.3698190450668335,
+        "abs_coefficient": 0.3698190450668335,
+        "odds_ratio": 0.6908593773841858
+      },
+      {
+        "feature": "cat__age_cleaned_6",
+        "coefficient": -0.3502862751483917,
+        "abs_coefficient": 0.3502862751483917,
+        "odds_ratio": 0.7044863700866699
+      },
+      {
+        "feature": "num__customer_tx_count_30step",
+        "coefficient": -0.29643356800079346,
+        "abs_coefficient": 0.29643356800079346,
+        "odds_ratio": 0.743465006351471
+      },
+      {
+        "feature": "cat__merchant_M117188757",
+        "coefficient": -0.25494369864463806,
+        "abs_coefficient": 0.25494369864463806,
+        "odds_ratio": 0.7749601602554321
+      },
+      {
+        "feature": "cat__age_cleaned_3",
+        "coefficient": -0.23869886994361877,
+        "abs_coefficient": 0.23869886994361877,
+        "odds_ratio": 0.7876520752906799
+      },
+      {
+        "feature": "cat__merchant_M692898500",
+        "coefficient": -0.2228105366230011,
+        "abs_coefficient": 0.2228105366230011,
+        "odds_ratio": 0.800266444683075
+      },
+      {
+        "feature": "num__merchant_prior_customer_degree",
+        "coefficient": -0.21515151858329773,
+        "abs_coefficient": 0.21515151858329773,
+        "odds_ratio": 0.8064192533493042
+      },
+      {
+        "feature": "num__customer_tenure_steps",
+        "coefficient": -0.2070055902004242,
+        "abs_coefficient": 0.2070055902004242,
+        "odds_ratio": 0.8130151033401489
+      },
+      {
+        "feature": "cat__age_cleaned_1",
+        "coefficient": -0.1623833328485489,
+        "abs_coefficient": 0.1623833328485489,
+        "odds_ratio": 0.8501152992248535
+      },
+      {
+        "feature": "cat__age_cleaned_2",
+        "coefficient": -0.14271177351474762,
+        "abs_coefficient": 0.14271177351474762,
+        "odds_ratio": 0.8670039176940918
+      },
+      {
+        "feature": "num__customer_tx_count_1step",
+        "coefficient": 0.1266859620809555,
+        "abs_coefficient": 0.1266859620809555,
+        "odds_ratio": 1.135060429573059
+      },
+      {
+        "feature": "cat__merchant_M1726401631",
+        "coefficient": -0.08644314110279083,
+        "abs_coefficient": 0.08644314110279083,
+        "odds_ratio": 0.9171876907348633
+      },
+      {
+        "feature": "num__log_amount",
+        "coefficient": -0.07482971251010895,
+        "abs_coefficient": 0.07482971251010895,
+        "odds_ratio": 0.9279015064239502
+      },
+      {
+        "feature": "num__customer_amt_total_30step",
+        "coefficient": 0.06169984117150307,
+        "abs_coefficient": 0.06169984117150307,
+        "odds_ratio": 1.063642978668213
+      },
+      {
+        "feature": "num__customer_amt_total_7step",
+        "coefficient": 0.05495721846818924,
+        "abs_coefficient": 0.05495721846818924,
+        "odds_ratio": 1.0564954280853271
+      },
+      {
+        "feature": "num__customer_amt_total_1step",
+        "coefficient": 0.012595172971487045,
+        "abs_coefficient": 0.012595172971487045,
+        "odds_ratio": 1.0126748085021973
+      },
+      {
+        "feature": "num__customer_tx_count_7step",
+        "coefficient": 0.009825097396969795,
+        "abs_coefficient": 0.009825097396969795,
+        "odds_ratio": 1.0098735094070435
+      },
+      {
+        "feature": "num__customer_avg_amount_30step",
+        "coefficient": 0.008033457212150097,
+        "abs_coefficient": 0.008033457212150097,
+        "odds_ratio": 1.0080658197402954
+      },
+      {
+        "feature": "num__amount_deviation_ratio",
+        "coefficient": -0.004054355435073376,
+        "abs_coefficient": 0.004054355435073376,
+        "odds_ratio": 0.9959538578987122
+      }
+    ],
+    "top_positive_risk_drivers": [
+      {
+        "feature": "cat__merchant_M480139044",
+        "coefficient": 5.467710971832275,
+        "abs_coefficient": 5.467710971832275,
+        "odds_ratio": 236.91726684570312
+      },
+      {
+        "feature": "cat__merchant_M547558035",
+        "coefficient": 4.340055465698242,
+        "abs_coefficient": 4.340055465698242,
+        "odds_ratio": 76.7117919921875
+      },
+      {
+        "feature": "cat__merchant_M2122776122",
+        "coefficient": 3.8982203006744385,
+        "abs_coefficient": 3.8982203006744385,
+        "odds_ratio": 49.314605712890625
+      },
+      {
+        "feature": "cat__category_es_leisure",
+        "coefficient": 3.821859359741211,
+        "abs_coefficient": 3.821859359741211,
+        "odds_ratio": 45.68907928466797
+      },
+      {
+        "feature": "cat__merchant_M1873032707",
+        "coefficient": 3.775209903717041,
+        "abs_coefficient": 3.775209903717041,
+        "odds_ratio": 43.606658935546875
+      },
+      {
+        "feature": "cat__merchant_M840466850",
+        "coefficient": 3.153933048248291,
+        "abs_coefficient": 3.153933048248291,
+        "odds_ratio": 23.42802619934082
+      },
+      {
+        "feature": "cat__merchant_M980657600",
+        "coefficient": 3.1208817958831787,
+        "abs_coefficient": 3.1208817958831787,
+        "odds_ratio": 22.66635513305664
+      },
+      {
+        "feature": "cat__merchant_M857378720",
+        "coefficient": 2.994913339614868,
+        "abs_coefficient": 2.994913339614868,
+        "odds_ratio": 19.983627319335938
+      },
+      {
+        "feature": "cat__merchant_M2011752106",
+        "coefficient": 2.933638334274292,
+        "abs_coefficient": 2.933638334274292,
+        "odds_ratio": 18.7958927154541
+      },
+      {
+        "feature": "cat__merchant_M923029380",
+        "coefficient": 2.8578548431396484,
+        "abs_coefficient": 2.8578548431396484,
+        "odds_ratio": 17.424110412597656
+      },
+      {
+        "feature": "cat__merchant_M1198415165",
+        "coefficient": 2.7855803966522217,
+        "abs_coefficient": 2.7855803966522217,
+        "odds_ratio": 16.2092227935791
+      },
+      {
+        "feature": "cat__merchant_M17379832",
+        "coefficient": 2.4594883918762207,
+        "abs_coefficient": 2.4594883918762207,
+        "odds_ratio": 11.698823928833008
+      },
+      {
+        "feature": "cat__category_es_sportsandtoys",
+        "coefficient": 2.4573419094085693,
+        "abs_coefficient": 2.4573419094085693,
+        "odds_ratio": 11.673739433288574
+      },
+      {
+        "feature": "cat__merchant_M1748431652",
+        "coefficient": 2.3896477222442627,
+        "abs_coefficient": 2.3896477222442627,
+        "odds_ratio": 10.909649848937988
+      },
+      {
+        "feature": "cat__merchant_M50039827",
+        "coefficient": 2.077194929122925,
+        "abs_coefficient": 2.077194929122925,
+        "odds_ratio": 7.982047080993652
+      }
+    ],
+    "top_negative_risk_drivers": [
+      {
+        "feature": "cat__category_es_transportation",
+        "coefficient": -7.4918694496154785,
+        "abs_coefficient": 7.4918694496154785,
+        "odds_ratio": 0.0005575995310209692
+      },
+      {
+        "feature": "cat__merchant_M1946091778",
+        "coefficient": -5.211279392242432,
+        "abs_coefficient": 5.211279392242432,
+        "odds_ratio": 0.005454690661281347
+      },
+      {
+        "feature": "cat__merchant_M1053599405",
+        "coefficient": -4.751648902893066,
+        "abs_coefficient": 4.751648902893066,
+        "odds_ratio": 0.008637440390884876
+      },
+      {
+        "feature": "cat__merchant_M45060432",
+        "coefficient": -4.3988261222839355,
+        "abs_coefficient": 4.3988261222839355,
+        "odds_ratio": 0.012291761115193367
+      },
+      {
+        "feature": "cat__merchant_M1913465890",
+        "coefficient": -4.175269603729248,
+        "abs_coefficient": 4.175269603729248,
+        "odds_ratio": 0.015371046960353851
+      },
+      {
+        "feature": "cat__merchant_M1352454843",
+        "coefficient": -4.002392292022705,
+        "abs_coefficient": 4.002392292022705,
+        "odds_ratio": 0.018271874636411667
+      },
+      {
+        "feature": "cat__merchant_M1823072687",
+        "coefficient": -3.8535852432250977,
+        "abs_coefficient": 3.8535852432250977,
+        "odds_ratio": 0.021203581243753433
+      },
+      {
+        "feature": "cat__merchant_M1400236507",
+        "coefficient": -3.8471126556396484,
+        "abs_coefficient": 3.8471126556396484,
+        "odds_ratio": 0.021341267973184586
+      },
+      {
+        "feature": "cat__merchant_M348934600",
+        "coefficient": -3.63828182220459,
+        "abs_coefficient": 3.63828182220459,
+        "odds_ratio": 0.026297489181160927
+      },
+      {
+        "feature": "cat__merchant_M349281107",
+        "coefficient": -3.242786169052124,
+        "abs_coefficient": 3.242786169052124,
+        "odds_ratio": 0.039054930210113525
+      },
+      {
+        "feature": "cat__merchant_M1842530320",
+        "coefficient": -3.23118257522583,
+        "abs_coefficient": 3.23118257522583,
+        "odds_ratio": 0.03951074555516243
+      },
+      {
+        "feature": "cat__merchant_M1872033263",
+        "coefficient": -3.1966166496276855,
+        "abs_coefficient": 3.1966166496276855,
+        "odds_ratio": 0.040900349617004395
+      },
+      {
+        "feature": "cat__category_es_food",
+        "coefficient": -3.1289806365966797,
+        "abs_coefficient": 3.1289806365966797,
+        "odds_ratio": 0.04376238211989403
+      },
+      {
+        "feature": "cat__merchant_M85975013",
+        "coefficient": -3.1289806365966797,
+        "abs_coefficient": 3.1289806365966797,
+        "odds_ratio": 0.04376238211989403
+      },
+      {
+        "feature": "num__merchant_tx_count_30step",
+        "coefficient": -3.122671365737915,
+        "abs_coefficient": 3.122671365737915,
+        "odds_ratio": 0.044039368629455566
+      }
+    ]
+  },
+  "coefficients_contract_b": {
+    "intercept": -3.5524275302886963,
+    "features": [
+      {
+        "feature": "new_beneficiary",
+        "coefficient": 2.100200891494751,
+        "abs_coefficient": 2.100200891494751,
+        "odds_ratio": 8.167811393737793
+      },
+      {
+        "feature": "is_amount_deviation_ratio_missing",
+        "coefficient": 0.7004172801971436,
+        "abs_coefficient": 0.7004172801971436,
+        "odds_ratio": 2.0145931243896484
+      },
+      {
+        "feature": "amount",
+        "coefficient": 0.6993127465248108,
+        "abs_coefficient": 0.6993127465248108,
+        "odds_ratio": 2.012369155883789
+      },
+      {
+        "feature": "account_age_days",
+        "coefficient": 0.4299340546131134,
+        "abs_coefficient": 0.4299340546131134,
+        "odds_ratio": 1.537156105041504
+      },
+      {
+        "feature": "customer_transaction_count_24h",
+        "coefficient": -0.34565699100494385,
+        "abs_coefficient": 0.34565699100494385,
+        "odds_ratio": 0.7077552080154419
+      },
+      {
+        "feature": "customer_average_amount_30d",
+        "coefficient": 0.12588876485824585,
+        "abs_coefficient": 0.12588876485824585,
+        "odds_ratio": 1.1341559886932373
+      },
+      {
+        "feature": "log_amount",
+        "coefficient": 0.09515900164842606,
+        "abs_coefficient": 0.09515900164842606,
+        "odds_ratio": 1.0998337268829346
+      },
+      {
+        "feature": "customer_transaction_count_7d",
+        "coefficient": -0.07607463747262955,
+        "abs_coefficient": 0.07607463747262955,
+        "odds_ratio": 0.9267470836639404
+      },
+      {
+        "feature": "customer_amount_total_24h",
+        "coefficient": 0.04599980264902115,
+        "abs_coefficient": 0.04599980264902115,
+        "odds_ratio": 1.0470741987228394
+      },
+      {
+        "feature": "amount_deviation_ratio",
+        "coefficient": -0.01063684280961752,
+        "abs_coefficient": 0.01063684280961752,
+        "odds_ratio": 0.9894195199012756
+      }
+    ],
+    "top_positive_risk_drivers": [
+      {
+        "feature": "new_beneficiary",
+        "coefficient": 2.100200891494751,
+        "abs_coefficient": 2.100200891494751,
+        "odds_ratio": 8.167811393737793
+      },
+      {
+        "feature": "is_amount_deviation_ratio_missing",
+        "coefficient": 0.7004172801971436,
+        "abs_coefficient": 0.7004172801971436,
+        "odds_ratio": 2.0145931243896484
+      },
+      {
+        "feature": "amount",
+        "coefficient": 0.6993127465248108,
+        "abs_coefficient": 0.6993127465248108,
+        "odds_ratio": 2.012369155883789
+      },
+      {
+        "feature": "account_age_days",
+        "coefficient": 0.4299340546131134,
+        "abs_coefficient": 0.4299340546131134,
+        "odds_ratio": 1.537156105041504
+      },
+      {
+        "feature": "customer_average_amount_30d",
+        "coefficient": 0.12588876485824585,
+        "abs_coefficient": 0.12588876485824585,
+        "odds_ratio": 1.1341559886932373
+      },
+      {
+        "feature": "log_amount",
+        "coefficient": 0.09515900164842606,
+        "abs_coefficient": 0.09515900164842606,
+        "odds_ratio": 1.0998337268829346
+      },
+      {
+        "feature": "customer_amount_total_24h",
+        "coefficient": 0.04599980264902115,
+        "abs_coefficient": 0.04599980264902115,
+        "odds_ratio": 1.0470741987228394
+      }
+    ],
+    "top_negative_risk_drivers": [
+      {
+        "feature": "customer_transaction_count_24h",
+        "coefficient": -0.34565699100494385,
+        "abs_coefficient": 0.34565699100494385,
+        "odds_ratio": 0.7077552080154419
+      },
+      {
+        "feature": "customer_transaction_count_7d",
+        "coefficient": -0.07607463747262955,
+        "abs_coefficient": 0.07607463747262955,
+        "odds_ratio": 0.9267470836639404
+      },
+      {
+        "feature": "amount_deviation_ratio",
+        "coefficient": -0.01063684280961752,
+        "abs_coefficient": 0.01063684280961752,
+        "odds_ratio": 0.9894195199012756
+      }
+    ]
+  },
+  "permutation_importance_contract_a": {
+    "baseline_subsample_pr_auc": 0.8925772055433218,
+    "features": [
+      {
+        "feature": "num__amount",
+        "importance_mean": 0.29077467228539494,
+        "importance_std": 0.009034337772435366
+      },
+      {
+        "feature": "cat__category_es_transportation",
+        "importance_mean": 0.12560375814856994,
+        "importance_std": 0.014262204697242199
+      },
+      {
+        "feature": "num__merchant_tx_count_30step",
+        "importance_mean": 0.09729232467620519,
+        "importance_std": 0.009692500617007927
+      },
+      {
+        "feature": "cat__merchant_M1823072687",
+        "importance_mean": 0.0516988433350745,
+        "importance_std": 0.005583249197033747
+      },
+      {
+        "feature": "cat__merchant_M480139044",
+        "importance_mean": 0.05002756786659331,
+        "importance_std": 0.000781297172543643
+      },
+      {
+        "feature": "num__customer_prior_merchant_degree",
+        "importance_mean": 0.017202142264275928,
+        "importance_std": 0.0013517186401107797
+      },
+      {
+        "feature": "cat__gender_cleaned_F",
+        "importance_mean": 0.01693715176394957,
+        "importance_std": 0.0008756392192058337
+      },
+      {
+        "feature": "cat__merchant_M348934600",
+        "importance_mean": 0.015089398497767212,
+        "importance_std": 0.0011987459812586808
+      },
+      {
+        "feature": "cat__merchant_M980657600",
+        "importance_mean": 0.014544246426567523,
+        "importance_std": 0.00041103642938976294
+      },
+      {
+        "feature": "cat__category_es_sportsandtoys",
+        "importance_mean": 0.011470668273192689,
+        "importance_std": 0.00030020660562466567
+      },
+      {
+        "feature": "cat__merchant_M1873032707",
+        "importance_mean": 0.009388907023359483,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M547558035",
+        "importance_mean": 0.008877020715400086,
+        "importance_std": 0.0015845856247179255
+      },
+      {
+        "feature": "cat__gender_cleaned_M",
+        "importance_mean": 0.008308809326155927,
+        "importance_std": 0.002783089283806656
+      },
+      {
+        "feature": "cat__merchant_M1053599405",
+        "importance_mean": 0.004476212017938648,
+        "importance_std": 0.0016631070128635395
+      },
+      {
+        "feature": "cat__merchant_M2011752106",
+        "importance_mean": 0.004309382011328466,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M1198415165",
+        "importance_mean": 0.003811651322781976,
+        "importance_std": 0.0003967263865014707
+      },
+      {
+        "feature": "cat__category_es_tech",
+        "importance_mean": 0.003756737464877554,
+        "importance_std": 0.000588026175586037
+      },
+      {
+        "feature": "cat__merchant_M2122776122",
+        "importance_mean": 0.003636710444854918,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__category_es_health",
+        "importance_mean": 0.0031332965246595457,
+        "importance_std": 0.000511928363613656
+      },
+      {
+        "feature": "cat__category_es_otherservices",
+        "importance_mean": 0.0031163792935905064,
+        "importance_std": 2.6821490606344114e-05
+      },
+      {
+        "feature": "cat__merchant_M1888755466",
+        "importance_mean": 0.0031163792935905064,
+        "importance_std": 2.6821490606344114e-05
+      },
+      {
+        "feature": "cat__category_es_hotelservices",
+        "importance_mean": 0.0031130606116982116,
+        "importance_std": 5.627233431041321e-06
+      },
+      {
+        "feature": "cat__merchant_M1946091778",
+        "importance_mean": 0.0030045810088677647,
+        "importance_std": 0.0011254798732803686
+      },
+      {
+        "feature": "cat__category_es_leisure",
+        "importance_mean": 0.0030042253323098547,
+        "importance_std": 0.0007576388953707596
+      },
+      {
+        "feature": "num__customer_amt_total_30step",
+        "importance_mean": 0.002319319536244313,
+        "importance_std": 0.0007041069329601535
+      },
+      {
+        "feature": "cat__category_es_food",
+        "importance_mean": 0.001877752629985352,
+        "importance_std": 0.002831747379667512
+      },
+      {
+        "feature": "cat__merchant_M85975013",
+        "importance_mean": 0.001877752629985352,
+        "importance_std": 0.002831747379667512
+      },
+      {
+        "feature": "num__customer_amt_total_7step",
+        "importance_mean": 0.0018003661984323422,
+        "importance_std": 0.0007265055360422626
+      },
+      {
+        "feature": "cat__merchant_M1748431652",
+        "importance_mean": 0.001519946624848001,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M1788569036",
+        "importance_mean": 0.001361842841431038,
+        "importance_std": 9.623385082962206e-06
+      },
+      {
+        "feature": "bin__is_new_merchant",
+        "importance_mean": 0.0011924947867243036,
+        "importance_std": 0.000474219237986762
+      },
+      {
+        "feature": "cat__category_es_fashion",
+        "importance_mean": 0.0011821152402644957,
+        "importance_std": 0.00029982901787315174
+      },
+      {
+        "feature": "cat__merchant_M45060432",
+        "importance_mean": 0.0011465125396607674,
+        "importance_std": 9.801691696524812e-07
+      },
+      {
+        "feature": "cat__merchant_M1400236507",
+        "importance_mean": 0.001035375179778623,
+        "importance_std": 0.0012321439405599335
+      },
+      {
+        "feature": "cat__merchant_M209847108",
+        "importance_mean": 0.0007581750306929758,
+        "importance_std": 1.3650465349345376e-05
+      },
+      {
+        "feature": "cat__merchant_M1913465890",
+        "importance_mean": 0.0006692122117101981,
+        "importance_std": 0.00015654722542868005
+      },
+      {
+        "feature": "num__customer_tx_count_1step",
+        "importance_mean": 0.0006535614441008549,
+        "importance_std": 0.00021461953858870796
+      },
+      {
+        "feature": "cat__merchant_M50039827",
+        "importance_mean": 0.0006090487558854107,
+        "importance_std": 0.00011122416106999551
+      },
+      {
+        "feature": "cat__merchant_M840466850",
+        "importance_mean": 0.0005665357101009757,
+        "importance_std": 0.0007061911076733356
+      },
+      {
+        "feature": "cat__merchant_M349281107",
+        "importance_mean": 0.000558809364466358,
+        "importance_std": 0.0002375982336640027
+      },
+      {
+        "feature": "cat__merchant_M1352454843",
+        "importance_mean": 0.000551763962594487,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__category_es_barsandrestaurants",
+        "importance_mean": 0.0005184468671626622,
+        "importance_std": 0.0004024955687378127
+      },
+      {
+        "feature": "cat__merchant_M151143676",
+        "importance_mean": 0.0005184468671626622,
+        "importance_std": 0.0004024955687378127
+      },
+      {
+        "feature": "cat__category_es_wellnessandbeauty",
+        "importance_mean": 0.0004615689353851445,
+        "importance_std": 9.390893419019566e-05
+      },
+      {
+        "feature": "cat__merchant_M1600850729",
+        "importance_mean": 0.00039031249654467953,
+        "importance_std": 0.000275870785287244
+      },
+      {
+        "feature": "cat__merchant_M1649169323",
+        "importance_mean": 0.0003551948625355091,
+        "importance_std": 1.4898393115046494e-05
+      },
+      {
+        "feature": "cat__age_cleaned_UNKNOWN",
+        "importance_mean": 0.00032941126115678304,
+        "importance_std": 0.0005083845888829576
+      },
+      {
+        "feature": "cat__gender_cleaned_E",
+        "importance_mean": 0.00032941126115678304,
+        "importance_std": 0.0005083845888829576
+      },
+      {
+        "feature": "num__customer_tenure_steps",
+        "importance_mean": 0.0003157879352386021,
+        "importance_std": 0.00019518648213942083
+      },
+      {
+        "feature": "cat__merchant_M1294758098",
+        "importance_mean": 0.0002979213490272488,
+        "importance_std": 0.0001596346568650095
+      },
+      {
+        "feature": "cat__age_cleaned_2",
+        "importance_mean": 0.00020851267737046855,
+        "importance_std": 0.00024726697673476035
+      },
+      {
+        "feature": "num__customer_amt_total_1step",
+        "importance_mean": 0.00020253014634249075,
+        "importance_std": 9.495851088804812e-05
+      },
+      {
+        "feature": "cat__merchant_M1535107174",
+        "importance_mean": 0.0001579409209361652,
+        "importance_std": 3.028917238189556e-06
+      },
+      {
+        "feature": "num__customer_tx_count_7step",
+        "importance_mean": 0.00014452256070951464,
+        "importance_std": 5.988545682476531e-05
+      },
+      {
+        "feature": "cat__age_cleaned_5",
+        "importance_mean": 0.00012923252554456846,
+        "importance_std": 0.0002551749063765151
+      },
+      {
+        "feature": "cat__merchant_M97925176",
+        "importance_mean": 0.00011656960422531022,
+        "importance_std": 6.376177920553736e-05
+      },
+      {
+        "feature": "cat__merchant_M1842530320",
+        "importance_mean": 9.370863669625844e-05,
+        "importance_std": 2.194112840953742e-05
+      },
+      {
+        "feature": "cat__merchant_M1353266412",
+        "importance_mean": 8.706153284465667e-05,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__category_es_contents",
+        "importance_mean": 2.6529921550092855e-05,
+        "importance_std": 3.449331668858091e-05
+      },
+      {
+        "feature": "cat__age_cleaned_1",
+        "importance_mean": 2.609224392916924e-05,
+        "importance_std": 0.00019947386348391656
+      },
+      {
+        "feature": "cat__merchant_M732195782",
+        "importance_mean": 2.44289297660627e-05,
+        "importance_std": 5.726568732568626e-06
+      },
+      {
+        "feature": "cat__merchant_M1416436880",
+        "importance_mean": 2.3656974739716397e-05,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M1313686961",
+        "importance_mean": 2.1817388409117733e-05,
+        "importance_std": 3.53454342626034e-05
+      },
+      {
+        "feature": "cat__age_cleaned_4",
+        "importance_mean": 1.1282880605626803e-05,
+        "importance_std": 0.0007611538368157983
+      },
+      {
+        "feature": "cat__merchant_M348875670",
+        "importance_mean": 6.199974379894613e-06,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__gender_cleaned_UNKNOWN",
+        "importance_mean": 0.0,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M117188757",
+        "importance_mean": 0.0,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M1726401631",
+        "importance_mean": 0.0,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M2080407379",
+        "importance_mean": 0.0,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M677738360",
+        "importance_mean": 0.0,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M692898500",
+        "importance_mean": 0.0,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M933210764",
+        "importance_mean": 0.0,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M923029380",
+        "importance_mean": -2.862149822335791e-05,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "num__log_amount",
+        "importance_mean": -7.976112996207115e-05,
+        "importance_std": 0.00022966957820325627
+      },
+      {
+        "feature": "cat__merchant_M1741626453",
+        "importance_mean": -0.00012295875786105803,
+        "importance_std": 5.742199659450479e-06
+      },
+      {
+        "feature": "cat__merchant_M3697346",
+        "importance_mean": -0.00013719891036353035,
+        "importance_std": 2.2477714968759193e-05
+      },
+      {
+        "feature": "bin__is_amount_deviation_ratio_missing",
+        "importance_mean": -0.00015688825477577772,
+        "importance_std": 3.120391446446683e-05
+      },
+      {
+        "feature": "cat__age_cleaned_0",
+        "importance_mean": -0.00028130590465950495,
+        "importance_std": 0.0007303805200955942
+      },
+      {
+        "feature": "num__merchant_prior_customer_degree",
+        "importance_mean": -0.0003256303915363616,
+        "importance_std": 0.00034467532169270477
+      },
+      {
+        "feature": "cat__merchant_M78078399",
+        "importance_mean": -0.00033564196415562336,
+        "importance_std": 6.330274794070207e-05
+      },
+      {
+        "feature": "cat__age_cleaned_3",
+        "importance_mean": -0.0003943606459464825,
+        "importance_std": 0.0004198790250179582
+      },
+      {
+        "feature": "cat__age_cleaned_6",
+        "importance_mean": -0.0003998924983021901,
+        "importance_std": 0.00031060000351952084
+      },
+      {
+        "feature": "num__amount_deviation_ratio",
+        "importance_mean": -0.00043172523215303144,
+        "importance_std": 5.879818114021161e-05
+      },
+      {
+        "feature": "cat__merchant_M17379832",
+        "importance_mean": -0.0005269270723097241,
+        "importance_std": 1.9934408319637673e-05
+      },
+      {
+        "feature": "cat__category_es_home",
+        "importance_mean": -0.0006270991021519734,
+        "importance_std": 0.00012097075630586257
+      },
+      {
+        "feature": "cat__merchant_M1872033263",
+        "importance_mean": -0.0006546053280916583,
+        "importance_std": 0.0013269018563132739
+      },
+      {
+        "feature": "cat__category_es_hyper",
+        "importance_mean": -0.0006602010733179157,
+        "importance_std": 0.0006727951465643699
+      },
+      {
+        "feature": "cat__merchant_M855959430",
+        "importance_mean": -0.0006602010733179157,
+        "importance_std": 0.0006727951465643699
+      },
+      {
+        "feature": "cat__merchant_M857378720",
+        "importance_mean": -0.0009197948886532359,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M495352832",
+        "importance_mean": -0.0024379316226739167,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "num__customer_tx_count_30step",
+        "importance_mean": -0.003697313437483696,
+        "importance_std": 0.0007491060027174793
+      },
+      {
+        "feature": "num__customer_avg_amount_30step",
+        "importance_mean": -0.005323406888808242,
+        "importance_std": 0.00019078633337051652
+      },
+      {
+        "feature": "cat__category_es_travel",
+        "importance_mean": -0.0054599425895118054,
+        "importance_std": 6.741559884948935e-06
+      }
+    ],
+    "top_important_features": [
+      {
+        "feature": "num__amount",
+        "importance_mean": 0.29077467228539494,
+        "importance_std": 0.009034337772435366
+      },
+      {
+        "feature": "cat__category_es_transportation",
+        "importance_mean": 0.12560375814856994,
+        "importance_std": 0.014262204697242199
+      },
+      {
+        "feature": "num__merchant_tx_count_30step",
+        "importance_mean": 0.09729232467620519,
+        "importance_std": 0.009692500617007927
+      },
+      {
+        "feature": "cat__merchant_M1823072687",
+        "importance_mean": 0.0516988433350745,
+        "importance_std": 0.005583249197033747
+      },
+      {
+        "feature": "cat__merchant_M480139044",
+        "importance_mean": 0.05002756786659331,
+        "importance_std": 0.000781297172543643
+      },
+      {
+        "feature": "num__customer_prior_merchant_degree",
+        "importance_mean": 0.017202142264275928,
+        "importance_std": 0.0013517186401107797
+      },
+      {
+        "feature": "cat__gender_cleaned_F",
+        "importance_mean": 0.01693715176394957,
+        "importance_std": 0.0008756392192058337
+      },
+      {
+        "feature": "cat__merchant_M348934600",
+        "importance_mean": 0.015089398497767212,
+        "importance_std": 0.0011987459812586808
+      },
+      {
+        "feature": "cat__merchant_M980657600",
+        "importance_mean": 0.014544246426567523,
+        "importance_std": 0.00041103642938976294
+      },
+      {
+        "feature": "cat__category_es_sportsandtoys",
+        "importance_mean": 0.011470668273192689,
+        "importance_std": 0.00030020660562466567
+      },
+      {
+        "feature": "cat__merchant_M1873032707",
+        "importance_mean": 0.009388907023359483,
+        "importance_std": 0.0
+      },
+      {
+        "feature": "cat__merchant_M547558035",
+        "importance_mean": 0.008877020715400086,
+        "importance_std": 0.0015845856247179255
+      },
+      {
+        "feature": "cat__gender_cleaned_M",
+        "importance_mean": 0.008308809326155927,
+        "importance_std": 0.002783089283806656
+      },
+      {
+        "feature": "cat__merchant_M1053599405",
+        "importance_mean": 0.004476212017938648,
+        "importance_std": 0.0016631070128635395
+      },
+      {
+        "feature": "cat__merchant_M2011752106",
+        "importance_mean": 0.004309382011328466,
+        "importance_std": 0.0
+      }
+    ]
+  },
+  "permutation_importance_contract_b": {
+    "baseline_subsample_pr_auc": 0.6706540392124859,
+    "features": [
+      {
+        "feature": "amount",
+        "importance_mean": 0.5769008941559803,
+        "importance_std": 0.0019610310393237494
+      },
+      {
+        "feature": "customer_average_amount_30d",
+        "importance_mean": 0.07093836690910871,
+        "importance_std": 0.004914609016243478
+      },
+      {
+        "feature": "new_beneficiary",
+        "importance_mean": 0.019303297242927082,
+        "importance_std": 0.00048688977296995313
+      },
+      {
+        "feature": "log_amount",
+        "importance_mean": 0.001644742541984286,
+        "importance_std": 0.00026130910114306337
+      },
+      {
+        "feature": "is_amount_deviation_ratio_missing",
+        "importance_mean": 0.0015922492947256413,
+        "importance_std": 3.0171825491093338e-05
+      },
+      {
+        "feature": "customer_transaction_count_7d",
+        "importance_mean": 0.0011154496273845977,
+        "importance_std": 0.00028697748935534113
+      },
+      {
+        "feature": "customer_transaction_count_24h",
+        "importance_mean": 0.0006892642726731291,
+        "importance_std": 0.0007191458353551464
+      },
+      {
+        "feature": "amount_deviation_ratio",
+        "importance_mean": -0.00012463479062563287,
+        "importance_std": 4.8834283547216665e-05
+      },
+      {
+        "feature": "customer_amount_total_24h",
+        "importance_mean": -0.00021604268018138306,
+        "importance_std": 0.0005205278171937217
+      },
+      {
+        "feature": "account_age_days",
+        "importance_mean": -0.0014670113922942152,
+        "importance_std": 0.00024879272089850627
+      }
+    ],
+    "top_important_features": [
+      {
+        "feature": "amount",
+        "importance_mean": 0.5769008941559803,
+        "importance_std": 0.0019610310393237494
+      },
+      {
+        "feature": "customer_average_amount_30d",
+        "importance_mean": 0.07093836690910871,
+        "importance_std": 0.004914609016243478
+      },
+      {
+        "feature": "new_beneficiary",
+        "importance_mean": 0.019303297242927082,
+        "importance_std": 0.00048688977296995313
+      },
+      {
+        "feature": "log_amount",
+        "importance_mean": 0.001644742541984286,
+        "importance_std": 0.00026130910114306337
+      },
+      {
+        "feature": "is_amount_deviation_ratio_missing",
+        "importance_mean": 0.0015922492947256413,
+        "importance_std": 3.0171825491093338e-05
+      },
+      {
+        "feature": "customer_transaction_count_7d",
+        "importance_mean": 0.0011154496273845977,
+        "importance_std": 0.00028697748935534113
+      },
+      {
+        "feature": "customer_transaction_count_24h",
+        "importance_mean": 0.0006892642726731291,
+        "importance_std": 0.0007191458353551464
+      },
+      {
+        "feature": "amount_deviation_ratio",
+        "importance_mean": -0.00012463479062563287,
+        "importance_std": 4.8834283547216665e-05
+      },
+      {
+        "feature": "customer_amount_total_24h",
+        "importance_mean": -0.00021604268018138306,
+        "importance_std": 0.0005205278171937217
+      },
+      {
+        "feature": "account_age_days",
+        "importance_mean": -0.0014670113922942152,
+        "importance_std": 0.00024879272089850627
+      }
+    ]
+  },
+  "ablation_experiments": {
+    "full_contract_a": {
+      "name": "full_contract_a",
+      "description": "All 93 features",
+      "feature_count": 93,
+      "pr_auc": 0.9015918641097167,
+      "roc_auc": 0.9985230081232571,
+      "fit_time_seconds": 31.041605699807405
+    },
+    "ablate_merchant_identities": {
+      "name": "ablate_merchant_identities",
+      "description": "Remove 50 synthetic merchant IDs (43 features left)",
+      "feature_count": 43,
+      "pr_auc": 0.8259335786211959,
+      "roc_auc": 0.9959399996580336,
+      "fit_time_seconds": 29.772847400046885
+    },
+    "ablate_demographics": {
+      "name": "ablate_demographics",
+      "description": "Remove 12 demographic features (81 features left)",
+      "feature_count": 81,
+      "pr_auc": 0.902981330906102,
+      "roc_auc": 0.9985458421545129,
+      "fit_time_seconds": 51.403088099788874
+    },
+    "ablate_graph_features": {
+      "name": "ablate_graph_features",
+      "description": "Remove 4 graph/counterparty features (89 features left)",
+      "feature_count": 89,
+      "pr_auc": 0.8974556938128171,
+      "roc_auc": 0.998521756836997,
+      "fit_time_seconds": 50.11236760020256
+    },
+    "ablate_merchant_category": {
+      "name": "ablate_merchant_category",
+      "description": "Remove 15 category columns (78 features left)",
+      "feature_count": 78,
+      "pr_auc": 0.9019259614798918,
+      "roc_auc": 0.9985275236345437,
+      "fit_time_seconds": 50.323853499721736
+    },
+    "ablate_customer_velocity": {
+      "name": "ablate_customer_velocity",
+      "description": "Remove customer velocity/history (85 features left)",
+      "feature_count": 85,
+      "pr_auc": 0.9043025783799682,
+      "roc_auc": 0.998440077377677,
+      "fit_time_seconds": 25.953613500110805
+    },
+    "bridge_contract_b_plus_category": {
+      "name": "bridge_contract_b_plus_category",
+      "description": "Contract B (10 feats) + 15 Merchant Categories (25 features total)",
+      "feature_count": 25,
+      "pr_auc": 0.7814134779502073,
+      "roc_auc": 0.994907568028004,
+      "fit_time_seconds": 9.331746499985456
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "contract_a": {
+    "model_name": "RF_Contract_A",
+    "validation_samples": 108423,
+    "validation_fraud_count": 1200,
+    "pr_auc": 0.8401654198785002,
+    "roc_auc": 0.9971135934765241,
+    "latency_per_1k_ms": 3.389347279080219,
+    "metrics_at_default_threshold_0_5": {
+      "threshold": 0.5,
+      "precision": 0.43631539044730855,
+      "recall": 0.9591666666666666,
+      "f1_score": 0.5997915581031787,
+      "false_positive_rate": 0.013868293183365509,
+      "true_positives": 1151,
+      "false_positives": 1487,
+      "true_negatives": 105736,
+      "false_negatives": 49,
+      "alert_volume": 2638,
+      "alert_rate": 0.024330630954686735
+    },
+    "metrics_at_optimal_f1_threshold": {
+      "threshold": 0.7,
+      "precision": 0.6737637362637363,
+      "recall": 0.8175,
+      "f1_score": 0.7387048192771084,
+      "false_positive_rate": 0.004430019678613731,
+      "alert_volume": 1456,
+      "alert_rate": 0.013428885015172058
+    },
+    "fit_time_seconds": 28.650579900015146,
+    "n_features": 93,
+    "hyperparameters": {
+      "n_estimators": 100,
+      "max_depth": 12,
+      "min_samples_split": 10,
+      "min_samples_leaf": 4,
+      "class_weight": "balanced_subsample",
+      "random_state": 42
+    }
+  },
+  "contract_b": {
+    "model_name": "RF_Contract_B",
+    "validation_samples": 108423,
+    "validation_fraud_count": 1200,
+    "pr_auc": 0.7704568242250197,
+    "roc_auc": 0.9835923767910493,
+    "latency_per_1k_ms": 6.114152901063382,
+    "metrics_at_default_threshold_0_5": {
+      "threshold": 0.5,
+      "precision": 0.45336426914153133,
+      "recall": 0.8141666666666667,
+      "f1_score": 0.5824143070044709,
+      "false_positive_rate": 0.01098644880296205,
+      "true_positives": 977,
+      "false_positives": 1178,
+      "true_negatives": 106045,
+      "false_negatives": 223,
+      "alert_volume": 2155,
+      "alert_rate": 0.01987585659869216
+    },
+    "metrics_at_optimal_f1_threshold": {
+      "threshold": 0.75,
+      "precision": 0.7634892086330936,
+      "recall": 0.7075,
+      "f1_score": 0.7344290657439446,
+      "false_positive_rate": 0.0024528319483692862,
+      "alert_volume": 1112,
+      "alert_rate": 0.010256126467631407
+    },
+    "fit_time_seconds": 47.356478800065815,
+    "n_features": 10,
+    "hyperparameters": {
+      "n_estimators": 100,
+      "max_depth": 10,
+      "min_samples_split": 10,
+      "min_samples_leaf": 4,
+      "class_weight": "balanced_subsample",
+      "random_state": 42
+    }
+  }
+}
